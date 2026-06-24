@@ -1,0 +1,17 @@
+Go to GitHub and fork the repository: [https://github.com/mvsanthi123/maventestazure](https://github.com/mvsanthi123/maventestazure)
+Open [https://dev.azure.com](https://dev.azure.com) and log in
+Create a new organization
+Create a new project named exp10 and set visibility to private
+Go to Pipelines and click Create Pipeline
+Select GitHub and authorize your account
+Choose your forked repository (maventestazure)
+Select YAML or Starter Pipeline
+Replace the existing YAML with the provided Maven pipeline code
+Click Save and Run
+Select commit directly to main branch and click Run
+The pipeline will start automatically
+It will fetch code from GitHub, build using Maven, run tests, and generate artifact
+Check pipeline status and ensure build is successful
+Verify tests have passed and artifact is generated
+Go to Artifacts (drop) section
+Download or view the generated files
