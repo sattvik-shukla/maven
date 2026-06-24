@@ -20,3 +20,38 @@ mvn -version
 sudo su - jenkins
 cd /var/lib/jenkins/.m2/repository/com/mycompany/app/my-app/1.0-SNAPSHOT/
 java -jar my-app-1.0-SNAPSHOT.jar
+
+click settings
+plugins
+available plugins
+search maven
+install
+
+again settings
+tools
+under maven type name: Maven
+uncheck install automatically
+/opt/apache-maven-3.9.9
+
+go to Jenkins
+on top left-> new item
+give a name
+select freestyle proj
+click ok
+
+select git under source code
+put simple-java-maven-app repo link
+
+under build step select invoke top-level maven targets
+select Maven version
+in goals type
+clean install
+
+click build now
+if not building click nodes then configure monitors then 1gb to 100mb and 2gb to 200mb then build again
+to check our jar file
+sudo su - jenkins
+cd /var/lib/jenkins/.m2/repository/com/mycompany/app/my-app/1.0-SNAPSHOT/
+
+11.to see the outcome of jar file
+java -jar my-app-1.0-SNAPSHOT.jar
